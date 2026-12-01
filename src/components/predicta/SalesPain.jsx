@@ -4,20 +4,20 @@ import Revelar, { estilo } from './nuevo/Revelar';
 
 const rows = [
     {
-        pain: '"Me enteré de la ley cuando ya estaba aprobada."',
-        solution: 'La agenda te muestra las leyes, elecciones y fallos que te tocan antes de que pasen, con fecha y estado.',
+        pain: 'Una ley cambia tus costos y te enterás cuando ya salió en el Boletín Oficial.',
+        solution: 'La agenda sigue los proyectos que te tocan desde que entran en comisión: fecha, estado y en qué etapa están.',
     },
     {
-        pain: '"Leo las noticias todos los días y no sé cuáles me afectan."',
-        solution: 'Filtramos por tu sector, tu provincia y tus mercados: ves solo lo que te toca.',
+        pain: 'Leés diez noticias por día y ninguna te dice si algo cambia para tu empresa.',
+        solution: 'Cruzamos cada hecho con tu sector, tu tamaño, tu provincia y tus mercados. Ves solo lo que te toca, y por qué.',
     },
     {
-        pain: '"Me dicen que el país es complicado, pero nadie me dice cuánto."',
-        solution: 'Un número del 1 al 5 y un semáforo para cada frente de tu empresa.',
+        pain: 'Todos coinciden en que el contexto es difícil, pero nadie te dice cuánto pesa en tu negocio.',
+        solution: 'Tu exposición en un número del 1 al 5, con el semáforo de cada frente y el dato con fuente que lo explica.',
     },
     {
-        pain: '"Cuando cambian las reglas, no sé qué hacer primero."',
-        solution: 'Para cada hecho, tres escenarios y qué hacer ahora en cada uno.',
+        pain: 'Cambian las reglas y tenés que decidir antes de saber cómo termina.',
+        solution: 'Para cada hecho, tres escenarios (optimista, intermedio y pesimista) y qué conviene preparar en cada uno.',
     },
 ];
 
@@ -26,8 +26,8 @@ export default function SalesPain() {
         <section className={estilo.seccion}>
             <div className={estilo.contenedor}>
                 <Revelar className="max-w-3xl">
-                    <p className={estilo.eyebrow}>Por qué los empresarios usan Predicta</p>
-                    <h2 className={`${estilo.titulo} mt-5`}>¿Reconocés alguna de estas situaciones?</h2>
+                    <p className={estilo.eyebrow}>Para qué sirve Predicta</p>
+                    <h2 className={`${estilo.titulo} mt-5`}>Decisiones que hoy se toman a ciegas</h2>
                 </Revelar>
 
                 <div className="mt-14 grid gap-4 md:grid-cols-2 md:gap-5">
